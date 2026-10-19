@@ -1,0 +1,1 @@
+Wick is MIT licensed. Built for the Build, Ship, Shape Amazon Developer Hackathon. These pages summarise the repository's documents; where they differ, the documents in [`docs/`](https://github.com/rogerjeasy/wick/tree/main/docs) win.
