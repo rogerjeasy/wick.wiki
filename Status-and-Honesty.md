@@ -2,8 +2,6 @@
 
 Wick was built without hardware, which the hackathon allows. This page says exactly what is real and what stands in for something.
 
-> **Note on timing.** These pages describe the project as it will stand when pull requests [#136](https://github.com/rogerjeasy/wick/pull/136) (Fire OS release signing), [#138](https://github.com/rogerjeasy/wick/pull/138) (Guardian and other scripts) and [#139](https://github.com/rogerjeasy/wick/pull/139) (durable spend budgets) are merged. Until then, the code on `main` lags the text in those three places.
-
 ## What is real, and what is simulated
 
 | | In this submission |
