@@ -2,6 +2,8 @@
 
 No account and no hardware are needed. This takes about five minutes.
 
+> **Disclaimer:** her television in a browser tab is for quick testing only. Wick is a Fire TV app: judge it on the Vega Virtual Device or the Fire OS build in the Android TV emulator, as we did ([Deployment](Deployment)), or on a Fire TV. We ran it on a real Fire TV Stick 4K Select.
+
 ## The five steps
 
 1. **Open her television.** [d2sbabcft8sm3m.cloudfront.net/tv.html](https://d2sbabcft8sm3m.cloudfront.net/tv.html) shows a six-digit code and a QR code. The keyboard is the remote:

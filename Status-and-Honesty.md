@@ -1,12 +1,12 @@
 # Status and Honesty
 
-Wick was built without hardware, which the hackathon allows. This page says exactly what is real and what stands in for something.
+Wick was built on Amazon's simulators, which the hackathon allows, and then run on a real Fire TV Stick 4K Select. This page says exactly what is real and what stands in for something.
 
 ## What is real, and what is simulated
 
 | | In this submission |
 |---|---|
-| **Television** | The Vega Virtual Device and the Fire OS build on the Android TV emulator. A browser version runs the same cards and break rules for judges without either. |
+| **Television** | The Vega app on a real Fire TV Stick 4K Select (Vega OS), as the demo video shows, and on the Vega Virtual Device; the Fire OS build on the Android TV emulator. A browser version runs the same cards and break rules, for quick testing only. |
 | **Doorbell** | Ring's Developer Playground, behind Ring's real API. It sends no webhooks and has no chime, so demo homes use a clearly labelled stand-in doorbell with made-up visitors ([FL-027](Friction-Log)). |
 | **Alexa+** | A simulated surface that signs in with OAuth and calls the real MCP server ([FL-001](Friction-Log)). The Alexa+ add-on surface is partner-only. |
 | **Household** | A demo home with six weeks of simulated history, marked as simulated everywhere. |
@@ -16,11 +16,10 @@ Everything between those ends is real and deployed: the AWS stack, the MCP serve
 
 ## Not seen on real hardware
 
-- A Fire TV.
 - A Ring doorbell.
 - A spoken "Alexa, pause".
 
-Legibility at three metres, a real panel's contrast and sound have not been checked either.
+Legibility at three metres and sound on a real panel have not been measured, only seen on the Fire TV Stick 4K Select.
 
 ## Measured against the deployed stack
 

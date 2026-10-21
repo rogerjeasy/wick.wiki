@@ -12,7 +12,7 @@ Products for ageing at home are built for the caregiver: a phone app full of ale
 
 | Watch | Try | Read |
 |---|---|---|
-| [The demo video (3:04)](https://youtu.be/hekdQBD0KDU) | [Her television in a browser tab](https://d2sbabcft8sm3m.cloudfront.net/tv.html) | [The technical document](https://github.com/rogerjeasy/wick/blob/main/docs/WICK-TECHNICAL.md) |
+| [The demo video (3:04)](https://youtu.be/hekdQBD0KDU) | [Her television in a browser tab (quick testing)](https://d2sbabcft8sm3m.cloudfront.net/tv.html) | [The technical document](https://github.com/rogerjeasy/wick/blob/main/docs/WICK-TECHNICAL.md) |
 | [The project page](https://rogerjeasy.github.io/wick/) | [The family app](https://dmaz25jvryojp.cloudfront.net/) | [The friction log](Friction-Log) |
 | [The calm-point map](https://rogerjeasy.github.io/wick/calm-points/) | [How to try it, step by step](Try-It) | [Product feedback to Amazon](https://github.com/rogerjeasy/wick/blob/main/docs/PRODUCT-FEEDBACK.md) |
 

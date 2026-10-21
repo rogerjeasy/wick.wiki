@@ -8,7 +8,7 @@ Wick is a submission to **Build, Ship, Shape: Amazon Developer Hackathon**.
 | **Mini challenges** | AWS Builder and Open Source |
 | **Licence** | MIT |
 | **Repository** | [github.com/rogerjeasy/wick](https://github.com/rogerjeasy/wick) |
-| **Try it, no account or hardware** | [Television](https://d2sbabcft8sm3m.cloudfront.net/tv.html) and [family app](https://dmaz25jvryojp.cloudfront.net/) |
+| **Try it, no account or hardware** | [Television in a browser tab, for quick testing](https://d2sbabcft8sm3m.cloudfront.net/tv.html) and [family app](https://dmaz25jvryojp.cloudfront.net/) |
 | **The demo video** | [3:04 on YouTube](https://youtu.be/hekdQBD0KDU) |
 | **Product feedback** | Every tool, and 15 feature requests: [PRODUCT-FEEDBACK.md](https://github.com/rogerjeasy/wick/blob/main/docs/PRODUCT-FEEDBACK.md) |
 | **Friction log** | 45 entries: [Friction Log](Friction-Log) |
@@ -31,6 +31,6 @@ Wick is a submission to **Build, Ship, Shape: Amazon Developer Hackathon**.
 - [`vega-calm-ui`](https://github.com/rogerjeasy/vega-calm-ui), an accessible 10-foot component set for Vega, on npm.
 - A session store that lets Strands TypeScript agents keep their conversations in AgentCore Memory, offered to Amazon as [aws/bedrock-agentcore-sdk-typescript#287](https://github.com/aws/bedrock-agentcore-sdk-typescript/pull/287).
 
-## Built without hardware
+## Built on the simulators, then run on a real Fire TV
 
-The hackathon allows it, and this wiki says plainly what that means: see [Status and Honesty](Status-and-Honesty).
+Wick was built on Amazon's simulators, which the hackathon allows, and then run on a real Fire TV Stick 4K Select. This wiki says plainly what is real and what stands in: see [Status and Honesty](Status-and-Honesty).

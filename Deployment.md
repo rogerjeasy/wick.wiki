@@ -4,7 +4,7 @@ Each path stands on its own. A judge who only wants to see Wick working needs th
 
 | Path | Needs | What you get |
 |---|---|---|
-| **1. The hosted demo** | A browser | The deployed stack, a demo home, a television in a browser tab. See [Try It](Try-It). |
+| **1. The hosted demo** | A browser | The deployed stack, a demo home, a television in a browser tab, for quick testing only (judge Wick on the Vega or Fire OS simulator, or a Fire TV). See [Try It](Try-It). |
 | **2. Run the tests** | Node 22 | Every test, the type checks, the lint rules and the no-mocks guard. |
 | **3. Run it locally** | Node 22 | The family app and the real server on your laptop, with stand-ins for the television and the doorbell. See the [Developer Guide](Developer-Guide). |
 | **4. The Vega app** | The Vega SDK | Wick on the Vega Virtual Device, against the deployed stack. |
