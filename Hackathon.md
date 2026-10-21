@@ -9,7 +9,7 @@ Wick is a submission to **Build, Ship, Shape: Amazon Developer Hackathon**.
 | **Licence** | MIT |
 | **Repository** | [github.com/rogerjeasy/wick](https://github.com/rogerjeasy/wick) |
 | **Try it, no account or hardware** | [Television](https://d2sbabcft8sm3m.cloudfront.net/tv.html) and [family app](https://dmaz25jvryojp.cloudfront.net/) |
-| **The film** | [88 seconds](https://rogerjeasy.github.io/wick/media/wick-demo-1080.mp4) |
+| **The demo video** | [3:04 on YouTube](https://youtu.be/hekdQBD0KDU) |
 | **Product feedback** | Every tool, and 15 feature requests: [PRODUCT-FEEDBACK.md](https://github.com/rogerjeasy/wick/blob/main/docs/PRODUCT-FEEDBACK.md) |
 | **Friction log** | 45 entries: [Friction Log](Friction-Log) |
 
